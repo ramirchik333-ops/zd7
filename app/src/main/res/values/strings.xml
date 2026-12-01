@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Автопарк</string>
+    <string name="carousel_title">Маршруты автопарка</string>
+    <string name="carousel_subtitle">Листайте карточки свайпом — Carousel with MotionLayout</string>
+    <string name="carousel_map">Фотография маршрута с Яндекс.Карт</string>
+    <string name="carousel_next">Вперёд</string>
+    <string name="carousel_previous">Назад</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Автобус: кузов, окна и колёса в фиолетовой стилистике -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,34 L76,34 A6,6 0 0 1 82,40 L82,66 A4,4 0 0 1 78,70 L74,70 A8,8 0 0 0 58,70 L50,70 A8,8 0 0 0 34,70 L30,70 A4,4 0 0 1 26,66 L26,40 A6,6 0 0 1 32,34 Z" />
+    <path
+        android:fillColor="#6C3FC9"
+        android:pathData="M31,41 L52,41 L52,53 L31,53 Z" />
+    <path
+        android:fillColor="#6C3FC9"
+        android:pathData="M56,41 L77,41 L77,53 L56,53 Z" />
+    <path
+        android:fillColor="#6C3FC9"
+        android:pathData="M31,58 L77,58 L77,63 L31,63 Z" />
+    <path
+        android:fillColor="#E9DDFF"
+        android:pathData="M38,74 A6,6 0 1 1 50,74 A6,6 0 1 1 38,74 Z" />
+    <path
+        android:fillColor="#E9DDFF"
+        android:pathData="M58,74 A6,6 0 1 1 70,74 A6,6 0 1 1 58,74 Z" />
+</vector>

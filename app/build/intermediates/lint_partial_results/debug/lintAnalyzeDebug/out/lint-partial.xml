@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.5.1" type="partial_results">
+    <map id="NotificationPermission">
+        <location id="class"
+            file="$GRADLE_USER_HOME/caches/9.6.0/transforms/a9944574d4bee6b9db0d9ba176c77137/transformed/picasso-2.71828/jars/classes.jar"/>
+        <entry
+            name="className"
+            string="com/squareup/picasso/RemoteViewsAction$NotificationAction"/>
+    </map>
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.avtopark.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.color.purple_on_container"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="7"
+            column="12"
+            startOffset="268"
+            endLine="7"
+            endColumn="38"
+            endOffset="294"/>
+        <location id="R.color.purple_primary_dark"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="5"
+            column="12"
+            startOffset="163"
+            endLine="5"
+            endColumn="38"
+            endOffset="189"/>
+        <location id="R.style.Theme_Avtopark_Carousel"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/themes.xml"
+            line="10"
+            column="12"
+            startOffset="460"
+            endLine="10"
+            endColumn="42"
+            endOffset="490"/>
+        <entry
+            name="model"
+            string="color[purple_background(U),purple_primary(U),purple_container(U),ic_launcher_background(U),purple_primary_dark(D),purple_on_container(D)],drawable[bg_card_white(U),bg_dark_badge(U),bg_number_badge(U),ic_launcher_foreground(U),route_placeholder(U)],id[motionLayout(D),title(U),subtitle(U),carouselItem1(U),carouselItem2(U),carouselItem3(U),carousel(U),backward(U),forward(U),next(U),previous(U),controls(U),buttonPrevious(U),counter(U),buttonNext(U),routeMap(U),routeNumber(U),routeInterval(U),routeName(U),routeDescription(U),routeStats(U),routeDrivers(U),start(U)],layout[activity_carousel(U),content_route_carousel(U)],mipmap[ic_launcher(U)],string[app_name(U),carousel_title(U),carousel_subtitle(U),carousel_previous(U),carousel_next(U),carousel_map(U)],style[Theme_Avtopark(U),Theme_Avtopark_Carousel(D)],xml[carousel_scene(U)];22^0^2d^26^1^27^c^e^f^10^12^13^14^15^16^d^28^29,23^6^2^2a^8^1^7,24^3^9,2b^0,2c^2b^0,2d^14^21^15^c^d^11^16^e^f^10;;;"/>
+    </map>
+
+</incidents>

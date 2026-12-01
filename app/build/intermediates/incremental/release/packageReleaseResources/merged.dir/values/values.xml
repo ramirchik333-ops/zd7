@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#6C3FC9</color>
+    <color name="purple_background">#FBF8FF</color>
+    <color name="purple_container">#E9DDFF</color>
+    <color name="purple_on_container">#22005D</color>
+    <color name="purple_primary">#6C3FC9</color>
+    <color name="purple_primary_dark">#4B2A8F</color>
+    <item name="carouselItem1" type="id"/>
+    <item name="carouselItem2" type="id"/>
+    <item name="carouselItem3" type="id"/>
+    <string name="app_name">Автопарк</string>
+    <string name="carousel_map">Фотография маршрута с Яндекс.Карт</string>
+    <string name="carousel_next">Вперёд</string>
+    <string name="carousel_previous">Назад</string>
+    <string name="carousel_subtitle">Листайте карточки свайпом — Carousel with MotionLayout</string>
+    <string name="carousel_title">Маршруты автопарка</string>
+    <style name="Theme.Avtopark" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/purple_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Theme.Avtopark.Carousel" parent="Theme.Avtopark">
+        <item name="android:windowBackground">@color/purple_background</item>
+    </style>
+</resources>

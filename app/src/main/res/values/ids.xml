@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Идентификаторы карточек карусели: нужны и сцене MotionLayout, и активности. -->
+    <item name="carouselItem1" type="id" />
+    <item name="carouselItem2" type="id" />
+    <item name="carouselItem3" type="id" />
+</resources>

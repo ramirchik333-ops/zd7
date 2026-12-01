@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#4B2A8F</color>
+    <color name="purple_background">#15111B</color>
+    <color name="purple_container">#3A2A5C</color>
+    <color name="purple_on_container">#E9DDFF</color>
+    <color name="purple_primary">#CDB6FF</color>
+    <color name="purple_primary_dark">#6C3FC9</color>
+    <style name="Theme.Avtopark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/purple_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.Avtopark.Carousel" parent="Theme.Avtopark">
+        <item name="android:windowBackground">@color/purple_background</item>
+    </style>
+</resources>

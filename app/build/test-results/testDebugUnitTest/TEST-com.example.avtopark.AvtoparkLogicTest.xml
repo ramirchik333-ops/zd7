@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.avtopark.AvtoparkLogicTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-01T16:22:22.738Z" hostname="WIN-QGFUVQ98IGH" time="0.312">
+  <properties/>
+  <testcase name="loginValidationAcceptsCorrectData" classname="com.example.avtopark.AvtoparkLogicTest" time="0.08"/>
+  <testcase name="payrollAddsBusBonusAndExperienceBonus" classname="com.example.avtopark.AvtoparkLogicTest" time="0.012"/>
+  <testcase name="mapUrlContainsRouteCoordinates" classname="com.example.avtopark.AvtoparkLogicTest" time="0.035"/>
+  <testcase name="depreciationIsCappedAt100" classname="com.example.avtopark.AvtoparkLogicTest" time="0.086"/>
+  <testcase name="depreciationUsesAgeAndMileage" classname="com.example.avtopark.AvtoparkLogicTest" time="0.006"/>
+  <testcase name="passwordValidationRequiresLettersAndDigits" classname="com.example.avtopark.AvtoparkLogicTest" time="0.003"/>
+  <testcase name="moneyFormatsWithSpaces" classname="com.example.avtopark.AvtoparkLogicTest" time="0.023"/>
+  <testcase name="emailValidationAcceptsCorrectData" classname="com.example.avtopark.AvtoparkLogicTest" time="0.003"/>
+  <testcase name="experienceBonusIsCappedAt20Percent" classname="com.example.avtopark.AvtoparkLogicTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

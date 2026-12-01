@@ -1,0 +1,8 @@
+com.example.avtopark.app-pngs-0 C:\Users\user\AndroidStudioProjects\Avtopark\app\build\generated\res\pngs\release
+com.example.avtopark.app-updated_navigation_xml-1 C:\Users\user\AndroidStudioProjects\Avtopark\app\build\generated\updated_navigation_xml\release
+com.example.avtopark.app-packageReleaseResources-2 C:\Users\user\AndroidStudioProjects\Avtopark\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.example.avtopark.app-packageReleaseResources-3 C:\Users\user\AndroidStudioProjects\Avtopark\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.example.avtopark.app-release-4 C:\Users\user\AndroidStudioProjects\Avtopark\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.example.avtopark.app-main-5 C:\Users\user\AndroidStudioProjects\Avtopark\app\src\main\res
+com.example.avtopark.app-release-6 C:\Users\user\AndroidStudioProjects\Avtopark\app\src\release\res
+gradleHome-0 C:\Users\user\AndroidStudioProjects\.gradle-home

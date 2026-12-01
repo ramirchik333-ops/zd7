@@ -1,0 +1,62 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.avtopark.app-mergeReleaseResources-56:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\user\\AndroidStudioProjects\\.gradle-home\\caches\\9.6.0\\transforms\\e8a2d94527f918b412149808545b47f9\\transformed\\appcompat-1.7.1\\res\\values-night-v8\\values-night-v8.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,125,209,293,389,491,593,687",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "120,204,288,384,486,588,682,771"
+                    },
+                    "to": {
+                        "startLines": "8,9,10,11,12,13,14,24",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "372,442,526,610,706,808,910,1554",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "437,521,605,701,803,905,999,1638"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\user\\AndroidStudioProjects\\Avtopark\\app\\src\\main\\res\\values-night\\colors.xml",
+                    "from": {
+                        "startLines": "7,2,5,6,3,4",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "315,55,210,261,107,156",
+                        "endColumns": "56,51,50,53,48,53",
+                        "endOffsets": "367,102,256,310,151,205"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "55,112,164,215,269,318",
+                        "endColumns": "56,51,50,53,48,53",
+                        "endOffsets": "107,159,210,264,313,367"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\user\\AndroidStudioProjects\\Avtopark\\app\\src\\main\\res\\values-night\\themes.xml",
+                    "from": {
+                        "startLines": "2,9",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,448",
+                        "endLines": "7,11",
+                        "endColumns": "12,12",
+                        "endOffsets": "442,601"
+                    },
+                    "to": {
+                        "startLines": "15,21",
+                        "startColumns": "4,4",
+                        "startOffsets": "1004,1396",
+                        "endLines": "20,23",
+                        "endColumns": "12,12",
+                        "endOffsets": "1391,1549"
+                    }
+                }
+            ]
+        }
+    ]
+}

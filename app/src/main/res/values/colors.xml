@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_background">#FBF8FF</color>
+    <color name="purple_primary">#6C3FC9</color>
+    <color name="purple_primary_dark">#4B2A8F</color>
+    <color name="purple_container">#E9DDFF</color>
+    <color name="purple_on_container">#22005D</color>
+    <color name="ic_launcher_background">#6C3FC9</color>
+</resources>

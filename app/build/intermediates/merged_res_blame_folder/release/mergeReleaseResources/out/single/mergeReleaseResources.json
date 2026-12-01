@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.example.avtopark.app-release-58:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.avtopark.app-main-59:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.avtopark.app-release-58:/drawable_bg_number_badge.xml.flat",
+        "source": "com.example.avtopark.app-main-59:/drawable/bg_number_badge.xml"
+    },
+    {
+        "merged": "com.example.avtopark.app-release-58:/layout_activity_carousel.xml.flat",
+        "source": "com.example.avtopark.app-main-59:/layout/activity_carousel.xml"
+    },
+    {
+        "merged": "com.example.avtopark.app-release-58:/layout_content_route_carousel.xml.flat",
+        "source": "com.example.avtopark.app-main-59:/layout/content_route_carousel.xml"
+    },
+    {
+        "merged": "com.example.avtopark.app-release-58:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.avtopark.app-main-59:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.avtopark.app-release-58:/drawable_bg_card_white.xml.flat",
+        "source": "com.example.avtopark.app-main-59:/drawable/bg_card_white.xml"
+    },
+    {
+        "merged": "com.example.avtopark.app-release-58:/xml_carousel_scene.xml.flat",
+        "source": "com.example.avtopark.app-main-59:/xml/carousel_scene.xml"
+    },
+    {
+        "merged": "com.example.avtopark.app-release-58:/drawable_bg_dark_badge.xml.flat",
+        "source": "com.example.avtopark.app-main-59:/drawable/bg_dark_badge.xml"
+    },
+    {
+        "merged": "com.example.avtopark.app-release-58:/drawable_route_placeholder.xml.flat",
+        "source": "com.example.avtopark.app-main-59:/drawable/route_placeholder.xml"
+    }
+]
